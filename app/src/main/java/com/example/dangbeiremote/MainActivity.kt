@@ -444,8 +444,8 @@ class MainActivity : Activity() {
                 "Dangbei Virtual Remote",
                 "Android Bluetooth HID Remote",
                 "Virtual Remote",
-                reportDescriptor,
-                BluetoothHidDevice.SUBCLASS2_REMOTE_CONTROL
+                BluetoothHidDevice.SUBCLASS2_REMOTE_CONTROL,
+                reportDescriptor
             )
 
             val accepted = hidDevice.registerApp(
